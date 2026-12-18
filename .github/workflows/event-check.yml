@@ -1,0 +1,8 @@
+name: Verify Actions event
+on: [push, pull_request]
+permissions: {}
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo event-received
